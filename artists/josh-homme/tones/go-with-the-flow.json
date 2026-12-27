@@ -1,0 +1,12 @@
+{
+  "title": "Go with the Flow",
+  "album": "Songs for the Deaf",
+  "year": 2002,
+  "heard": "deaf",
+  "guitar": "Ovation Ultra GP",
+  "tuning": "C standard, though some players use E standard",
+  "note": "Recorded in the same small booth as No One Knows. Valentine doesn't say which amps this song used, so the VT-40 is the likely one, not a certain one.",
+  "amps": ["vt-40-2002"],
+  "parts": [{"by": "record", "name": "Rhythm", "chain": [["super-hard-on", "now and then"]]}],
+  "sources": ["electrikjam"]
+}

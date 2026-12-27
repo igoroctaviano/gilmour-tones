@@ -1,0 +1,12 @@
+{
+  "title": "Breathe",
+  "album": "The Dark Side of the Moon",
+  "year": 1973,
+  "heard": "pulse",
+  "guitar": "Stratocaster, bridge pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Whole song","chain":["cs-2","tube-driver-1","uni-vibe","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Chords / arpeggios","chain":["cs-2","tube-driver-1","uni-vibe","volume-pedal",["tc-2290","480 ms"]]}
+  ]
+}

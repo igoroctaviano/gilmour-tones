@@ -1,0 +1,12 @@
+{
+  "title": "First It Giveth",
+  "album": "Songs for the Deaf",
+  "year": 2002,
+  "heard": "deaf",
+  "guitar": "Ovation Ultra GP",
+  "tuning": "C♯ standard, one and a half steps down",
+  "note": "All VT-40, nothing else.",
+  "amps": ["vt-40-2002"],
+  "parts": [{"by": "record", "name": "Rhythm", "chain": []}],
+  "sources": ["tunelit"]
+}

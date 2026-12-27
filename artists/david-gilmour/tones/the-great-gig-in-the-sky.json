@@ -1,0 +1,11 @@
+{
+  "title": "The Great Gig in the Sky",
+  "album": "The Dark Side of the Moon",
+  "year": 1973,
+  "heard": "pulse",
+  "guitar": "Jedson lap steel",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Slides","chain":["cs-2","dyna-comp","ge-7-b","tc-2290","ce-2-left","doppolas"]}
+  ]
+}

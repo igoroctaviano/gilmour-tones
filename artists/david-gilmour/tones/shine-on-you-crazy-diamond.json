@@ -1,0 +1,18 @@
+{
+  "title": "Shine On You Crazy Diamond",
+  "album": "Wish You Were Here",
+  "year": 1975,
+  "heard": "pulse",
+  "guitar": "Stratocaster, neck and bridge pickups",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Intro solo","chain":["cs-2","dyna-comp","ge-7-c","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Syd's Theme","chain":["cs-2","ce-2","ge-7-b","pcm-70","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"2nd solo, verse","chain":["cs-2","tube-driver-2","tc-2290","doppolas"]},
+    {"by":"gilmourish","name":"Outro","chain":["cs-2","dyna-comp","ce-2","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Intro","chain":["cs-2","dyna-comp","ge-7-a","volume-pedal","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Syd's Theme","chain":["cs-2","ge-7-b","volume-pedal",["ce-2","mono"],["pcm-70","375 ms and 500 ms"],"ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Solos and verse","chain":["cs-2","tube-driver-2","volume-pedal",["tc-2290","500 ms on 2nd solo"],"ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Outro arpeggio riff","chain":["cs-2","tube-driver-2","volume-pedal",["tc-2290","310 ms"],"ce-2-left","doppolas"]}
+  ]
+}

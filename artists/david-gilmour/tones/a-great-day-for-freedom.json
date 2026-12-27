@@ -1,0 +1,14 @@
+{
+  "title": "A Great Day for Freedom",
+  "album": "The Division Bell",
+  "year": 1994,
+  "heard": "pulse",
+  "guitar": "Stratocaster, neck pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Rhythms and solo","chain":["cs-2","dyna-comp","ss-2","tube-driver-2","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Verse","chain":["cs-2","dyna-comp","tube-driver-1","ss-2","volume-pedal","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Solo","chain":["dyna-comp","ss-2","tube-driver-2","volume-pedal",["tc-2290","680 ms"],"ce-2-left","doppolas"]},
+    {"by":"rams-head","name":"Solo with a Big Muff alone","chain":[["rams-head-big-muff","","rams-head-great-day"]]}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "The Tone Hall",
+  "logo": [
+    "The Tone",
+    "Hall"
+  ],
+  "slug": "the-tone-hall",
+  "question": "Whose tone are you after?",
+  "description": "Pedal and amp settings for the sounds of David Gilmour, Josh Homme and others, knob by knob, with the source of each one.",
+  "repo": "https://github.com/igoroctaviano/gilmour-tones"
+}

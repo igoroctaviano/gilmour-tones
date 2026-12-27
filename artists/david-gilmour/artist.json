@@ -1,0 +1,18 @@
+{
+  "name": "David Gilmour",
+  "bands": "Pink Floyd and solo",
+  "line": "Compression, a Big Muff or a Tube Driver, long delays and a loud, clean Hiwatt.",
+  "color": "#93c5dc",
+  "ink": "#0b1d27",
+  "order": 1,
+  "knob": {"setting": "sovtek-big-muff-1994", "name": "Sustain", "says": "Big Muff sustain, 1994"},
+  "eras": [
+    {"id": "pulse", "live": true, "name": "PULSE, 1994", "line": "Song by song on the Division Bell tour. Two people have worked out these chains from photos and film, and they don't always agree, so both are here."},
+    {"id": "seventies", "name": "1977 and the Ram's Head", "line": "The Big Muff sound of Animals, into the Hiwatts of that year's tour."}
+  ],
+  "voices": {
+    "gilmourish": {"name": "Gilmourish", "source": "gilmourish-pulse"},
+    "kitrae": {"name": "Kit Rae", "source": "kitrae-tone"},
+    "rams-head": {"name": "Gilmourish", "source": "gilmourish-rams-head"}
+  }
+}

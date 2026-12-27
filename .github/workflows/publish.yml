@@ -1,0 +1,85 @@
+# Publishes the site to igoroctaviano.com/projects/<slug>/, the same way Pulseworks does.
+# site/build.mjs builds it from artists/ and gear/. The slug is in site/site.json.
+# SITE_DEPLOY_KEY is the private half of a write deploy key on igoroctaviano.github.io. Until that
+# secret is set on this repository the job says so and stops without failing.
+name: Publish the site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - artists/**
+      - gear/**
+      - site/**
+      - .github/workflows/publish.yml
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: node site/build.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: _site
+
+  publish:
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check that the deploy key is set
+        id: key
+        env:
+          KEY: ${{ secrets.SITE_DEPLOY_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then
+            echo "::notice::SITE_DEPLOY_KEY is not set on this repository, so nothing was published."
+            echo "set=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "set=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Get the built site
+        if: steps.key.outputs.set == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: built
+
+      - name: Check out igoroctaviano.com
+        if: steps.key.outputs.set == 'true'
+        uses: actions/checkout@v5
+        with:
+          repository: igoroctaviano/igoroctaviano.github.io
+          ssh-key: ${{ secrets.SITE_DEPLOY_KEY }}
+          path: site
+
+      - name: Copy, commit and push
+        if: steps.key.outputs.set == 'true'
+        run: |
+          mkdir -p site/public/projects
+          for p in $(ls built); do
+            rm -rf "site/public/projects/$p"
+            cp -R "built/$p" "site/public/projects/$p"
+          done
+          cd site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- $(ls ../built | sed 's|^|public/projects/|')
+          if git diff --cached --quiet; then
+            echo "The site is already up to date."
+            exit 0
+          fi
+          git commit -m "Update projects from ${GITHUB_REPOSITORY#*/}@${GITHUB_SHA::7}"
+          git push

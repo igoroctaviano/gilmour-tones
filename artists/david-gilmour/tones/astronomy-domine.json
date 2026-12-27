@@ -1,0 +1,14 @@
+{
+  "title": "Astronomy Domine",
+  "album": "The Piper at the Gates of Dawn",
+  "year": 1967,
+  "heard": "pulse",
+  "guitar": "Telecaster, bridge pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Rhythms","chain":["cs-2","tube-driver-2","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Solo","chain":["cs-2","tube-driver-2","mxr-ddl","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Whole song","chain":["cs-2","tube-driver-2","volume-pedal",["tc-2290","460 ms"],"ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Solo","chain":["cs-2","tube-driver-2","volume-pedal",["mxr-ddl","345 ms"],["tc-2290","460 ms"],"ce-2-left","doppolas"]}
+  ]
+}

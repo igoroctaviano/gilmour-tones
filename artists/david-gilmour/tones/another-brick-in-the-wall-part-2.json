@@ -1,0 +1,17 @@
+{
+  "title": "Another Brick in the Wall Part 2",
+  "album": "The Wall",
+  "year": 1979,
+  "heard": "pulse",
+  "guitar": "Stratocaster, neck pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Intro","chain":["cs-2","dyna-comp","ce-2","ge-7-b","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Rhythms verse","chain":["cs-2","dyna-comp","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Rhythms chorus","chain":["cs-2","tube-driver-2","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Solo","chain":["cs-2","tube-driver-2","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Intro (Part 1)","chain":["cs-2","dyna-comp",["ce-2","mono"],"volume-pedal",["tc-2290","440 ms"],"ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Rhythm","chain":["cs-2","dyna-comp","volume-pedal","tc-2290","doppolas"]},
+    {"by":"kitrae","name":"Solo","chain":["cs-2","tube-driver-2","volume-pedal",["tc-2290","540 ms"],"ce-2-left","doppolas"]}
+  ]
+}

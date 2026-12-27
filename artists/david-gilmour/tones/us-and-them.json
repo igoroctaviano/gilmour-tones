@@ -1,0 +1,12 @@
+{
+  "title": "Us and Them",
+  "album": "The Dark Side of the Moon",
+  "year": 1973,
+  "heard": "pulse",
+  "guitar": "Stratocaster, neck pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Rhythms verse","chain":["cs-2","tube-driver-1","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Rhythms chorus","chain":["cs-2","tube-driver-1","tube-driver-2","tc-2290","ce-2-left","doppolas"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Money",
+  "album": "The Dark Side of the Moon",
+  "year": 1973,
+  "heard": "pulse",
+  "guitar": "Stratocaster, bridge pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Rhythms","chain":["ss-2","tube-driver-2","ce-2-left"]},
+    {"by":"gilmourish","name":"1st and 3rd solo","chain":["cs-2","sovtek-big-muff","tube-driver-1","tc-2290","ce-2-left"]},
+    {"by":"gilmourish","name":"2nd solo","chain":["rat","tube-driver-1","ce-2-left","doppolas"]}
+  ]
+}

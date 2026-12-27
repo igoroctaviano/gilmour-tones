@@ -1,0 +1,10 @@
+{
+  "title": "One of These Days",
+  "album": "Meddle",
+  "year": 1971,
+  "heard": "pulse",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"kitrae","name":"Slide solos","chain":["cs-2","tube-driver-1","sovtek-big-muff","volume-pedal",["tc-2290","300 ms"],"ce-2-left","doppolas"]}
+  ]
+}

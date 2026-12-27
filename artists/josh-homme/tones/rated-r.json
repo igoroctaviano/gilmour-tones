@@ -1,0 +1,15 @@
+{
+  "title": "The Rated R filter",
+  "album": "Rated R",
+  "year": 2000,
+  "heard": "early",
+  "guitar": "Ovation Ultra GP",
+  "tuning": "C standard (C F B♭ E♭ G C)",
+  "note": "He first used the Maestro filter on this album and has called it his go-to pedal. The originals are rare and unreliable, so the second version uses the Stone Deaf pedal that later took its place on his board.",
+  "amps": ["vt-40-early"],
+  "parts": [
+    {"by": "history", "name": "Maestro", "chain": ["maestro-mpf-1"]},
+    {"by": "ours", "name": "Stone Deaf", "chain": [["pdf-1", "", "pdf-1-600"]]}
+  ],
+  "sources": ["gw-interview", "boost-sftd", "tunelit"]
+}

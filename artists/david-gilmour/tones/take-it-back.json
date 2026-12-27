@@ -1,0 +1,11 @@
+{
+  "title": "Take It Back",
+  "album": "The Division Bell",
+  "year": 1994,
+  "heard": "pulse",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"kitrae","name":"Rhythm","chain":["cs-2","dyna-comp","tube-driver-1","volume-pedal",["tc-2290","410 ms"],"ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Solo","chain":["tube-driver-1","sovtek-big-muff","volume-pedal",["tc-2290","410 ms"],"ce-2-left","doppolas"]}
+  ]
+}

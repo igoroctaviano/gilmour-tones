@@ -1,0 +1,10 @@
+{
+  "title": "Pigs (Three Different Ones)",
+  "album": "Animals",
+  "year": 1977,
+  "heard": "seventies",
+  "amps": ["hiwatt-1977", "kitrae-hiwatt-70s"],
+  "parts": [
+    {"by": "rams-head", "name": "Lead", "chain": [["rams-head-big-muff", "", "rams-head-pigs"]]}
+  ]
+}

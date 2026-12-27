@@ -1,0 +1,10 @@
+{
+  "title": "Marooned",
+  "album": "The Division Bell",
+  "year": 1994,
+  "heard": "pulse",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"kitrae","name":"Whole song","chain":["cs-2","ips-33b","tube-driver-2","volume-pedal",["tc-2290","500 ms"],"ce-2-left","doppolas"]}
+  ]
+}

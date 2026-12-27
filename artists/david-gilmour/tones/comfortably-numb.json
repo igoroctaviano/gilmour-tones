@@ -1,0 +1,13 @@
+{
+  "title": "Comfortably Numb",
+  "album": "The Wall",
+  "year": 1979,
+  "heard": "pulse",
+  "guitar": "Stratocaster, bridge pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Rhythms and 1st solo","chain":["sovtek-big-muff","tube-driver-1","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"2nd solo","chain":["cs-2","sovtek-big-muff","tube-driver-1","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"2nd solo “waving”","chain":["cs-2","sovtek-big-muff","tube-driver-1","tc-2290","mxr-ddl","ce-2-left","doppolas"]}
+  ]
+}

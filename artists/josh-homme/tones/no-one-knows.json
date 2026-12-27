@@ -1,0 +1,16 @@
+{
+  "title": "No One Knows",
+  "album": "Songs for the Deaf",
+  "year": 2002,
+  "heard": "deaf",
+  "guitar": "Ovation Ultra GP, neck pickup",
+  "tuning": "C standard (C F B♭ E♭ G C)",
+  "note": "Three amps recorded at once: a solid-state Peavey, the VT-40 and the Tube Works. Valentine kept the microphones off the speaker cones because the amps were so scratchy. A small Peavey Decade made most of the bass sound.",
+  "amps": ["vt-40-2002", "tube-works-rt-2100", "peavey-musician"],
+  "parts": [
+    {"by": "record", "name": "Three amps", "chain": [["super-hard-on", "now and then"]]},
+    {"by": "home", "name": "Decade Too", "chain": [], "amps": ["decade-too-saturation"]},
+    {"by": "ours", "name": "Filter into any amp", "chain": [["pdf-1", "", "pdf-1-600"]], "amps": ["vt-40-2002"]}
+  ],
+  "sources": ["boost-sftd", "tunelit"]
+}

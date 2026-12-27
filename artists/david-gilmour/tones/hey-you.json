@@ -1,0 +1,12 @@
+{
+  "title": "Hey You",
+  "album": "The Wall",
+  "year": 1979,
+  "heard": "pulse",
+  "guitar": "Stratocaster, bridge pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Rhythms","chain":["sovtek-big-muff","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Solo","chain":["cs-2","sovtek-big-muff","tube-driver-1","tc-2290","ce-2-left","doppolas"]}
+  ]
+}

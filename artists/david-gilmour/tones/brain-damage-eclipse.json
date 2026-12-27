@@ -1,0 +1,11 @@
+{
+  "title": "Brain Damage / Eclipse",
+  "album": "The Dark Side of the Moon",
+  "year": 1973,
+  "heard": "pulse",
+  "guitar": "Stratocaster, neck pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Rhythms","chain":["cs-2","tube-driver-1","cls-222","tc-2290","ce-2-left","doppolas"]}
+  ]
+}

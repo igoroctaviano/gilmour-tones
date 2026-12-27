@@ -1,0 +1,14 @@
+{
+  "title": "The Songs for the Deaf fuzz",
+  "album": "Songs for the Deaf",
+  "year": 2002,
+  "heard": "deaf",
+  "guitar": "Ovation Ultra GP",
+  "note": "The only fuzz pedal on the album was an old Foxx octave fuzz that belonged to Alain Johannes. The second version uses the octave fuzz Homme took on stage later.",
+  "amps": ["vt-40-2002"],
+  "parts": [
+    {"by": "record", "name": "Foxx", "chain": ["foxx-octave-fuzz"]},
+    {"by": "ours", "name": "Fulltone", "chain": [["ultimate-octave", "", "ultimate-octave-2010"]]}
+  ],
+  "sources": ["custom-boards"]
+}
