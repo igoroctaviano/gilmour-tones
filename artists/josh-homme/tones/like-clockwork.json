@@ -1,0 +1,15 @@
+{
+  "title": "…Like Clockwork boards",
+  "album": "Live, 2013",
+  "year": 2013,
+  "heard": "boards",
+  "guitar": "Motor Ave BelAire",
+  "tuning": "E standard for most of the album, C standard for Keep Your Eyes Peeled",
+  "note": "The three-amp setup was gone. Two VT-40 combos did it all, and a handwritten label on one switch seems to say “VT40 all the time”. The pedals are shown as they sat on the boards, not in signal order.",
+  "amps": ["vt-40-2013"],
+  "parts": [
+    {"by": "photo", "name": "Right board", "loose": true, "chain": ["whammy", "rotovibe", ["q-zone", "", "q-zone-2013"], ["ultimate-octave", "", "ultimate-octave-2013"], ["pdf-1", "", "pdf-1-2013"], ["ge-7", "", "ge-7-2013"]]},
+    {"by": "photo", "name": "Left board", "loose": true, "chain": ["pog", "demon", ["re-20", "marks not readable", null], ["echodrive", "", "echodrive-2013"], "morley-wah", "volume-pedal"]}
+  ],
+  "sources": ["tunelit", "mixdown-rundown"]
+}

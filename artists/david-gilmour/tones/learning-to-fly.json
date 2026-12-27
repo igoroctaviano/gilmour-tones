@@ -1,0 +1,13 @@
+{
+  "title": "Learning to Fly",
+  "album": "A Momentary Lapse of Reason",
+  "year": 1987,
+  "heard": "pulse",
+  "guitar": "Stratocaster, bridge pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Rhythms","chain":["cs-2","tube-driver-2","tc-2290","ce-2-left"]},
+    {"by":"kitrae","name":"Verse, chorus, middle break","chain":["cs-2","tube-driver-2","volume-pedal","tc-2290","ce-2-left"]},
+    {"by":"kitrae","name":"Solo","chain":["dyna-comp",["st-2","gain on max"],["tc-2290","520 ms"],"ce-2-left"]}
+  ]
+}

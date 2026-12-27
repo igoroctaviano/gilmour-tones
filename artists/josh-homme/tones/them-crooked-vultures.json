@@ -1,0 +1,14 @@
+{
+  "title": "Them Crooked Vultures",
+  "album": "Live, 2010",
+  "year": 2010,
+  "heard": "boards",
+  "guitar": "Maton and Motor Ave BelAire hollow bodies",
+  "note": "Two boards, one on each side of the microphone, feeding three amps at once through a splitter. The pedals are shown as they sat on the boards. The order the signal ran through them isn't known.",
+  "cab": "Ampeg 2x12 cabinets with old Celestions",
+  "amps": ["gibson-eh-185", "teisco-checkmate-25", "silvertone-twin-twelve"],
+  "parts": [
+    {"by": "photo", "name": "Right board", "loose": true, "chain": ["morley-wah", ["fat-boost", "", "fat-boost-2010"], ["micro-pog", "", "micro-pog-2010"], ["octave-multiplexer", "", "octave-multiplexer-2010"], ["ultimate-octave", "", "ultimate-octave-2010"], ["q-zone", "marks not readable", null]]},
+    {"by": "photo", "name": "Left board", "loose": true, "chain": [["moog-delay", "", "moog-delay-2010"], ["moog-lowpass", "", "moog-lowpass-2010"], ["echodrive", "", "echodrive-2010"], "super-fuzz", ["re-20", "marks not readable", null], "volume-pedal"]}
+  ]
+}

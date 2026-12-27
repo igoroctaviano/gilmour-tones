@@ -1,0 +1,17 @@
+{
+  "title": "Sorrow",
+  "album": "A Momentary Lapse of Reason",
+  "year": 1987,
+  "heard": "pulse",
+  "guitar": "Stratocaster, bridge pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Intro","chain":["sovtek-big-muff","tube-driver-1","ge-7-a","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Rhythms","chain":["sovtek-big-muff","tube-driver-1","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Solo","chain":["cs-2","sovtek-big-muff","tube-driver-1","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Intro","chain":["tube-driver-1","sovtek-big-muff","ge-7-a","volume-pedal",["tc-2290","630 ms"],"ce-2-left","doppolas"],"spc":"10"},
+    {"by":"kitrae","name":"Verse, first solo, chorus, middle break","chain":["tube-driver-1","sovtek-big-muff","volume-pedal",["tc-2290","630 ms"],"ce-2-left","doppolas"],"spc":"5"},
+    {"by":"kitrae","name":"Outro solo","chain":["cs-2","tube-driver-1","sovtek-big-muff","volume-pedal",["tc-2290","560 ms"],"ce-2-left","doppolas"],"spc":"5"},
+    {"by":"kitrae","name":"Outro","chain":["tube-driver-1","sovtek-big-muff","ge-7-a","volume-pedal",["tc-2290","630 ms"],"ce-2-left","doppolas"],"spc":"10"}
+  ]
+}

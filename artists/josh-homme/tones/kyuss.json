@@ -1,0 +1,13 @@
+{
+  "title": "Kyuss",
+  "album": "Welcome to Sky Valley",
+  "year": 1994,
+  "heard": "early",
+  "guitar": "Ovation Ultra GP, neck pickup",
+  "tuning": "C standard (C F B♭ E♭ G C)",
+  "note": "No pedals at all. The distortion is the preamp of the MosValve, into an Ampeg 8x10 bass cabinet. The low strings were left loose.",
+  "cab": "Ampeg 8x10 bass cabinet",
+  "amps": ["tube-works-rt-2100"],
+  "parts": [{"by": "history", "name": "Whole set", "chain": []}],
+  "sources": ["gw-interview"]
+}

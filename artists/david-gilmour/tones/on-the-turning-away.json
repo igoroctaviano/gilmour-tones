@@ -1,0 +1,11 @@
+{
+  "title": "On the Turning Away",
+  "album": "A Momentary Lapse of Reason",
+  "year": 1987,
+  "heard": "pulse",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"kitrae","name":"Verse","chain":["tube-driver-2","volume-pedal","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Solo","chain":["cs-2","tube-driver-1","sovtek-big-muff","volume-pedal",["tc-2290","540 ms"],"ce-2-left","doppolas"]}
+  ]
+}

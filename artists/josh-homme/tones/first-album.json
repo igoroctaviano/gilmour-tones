@@ -1,0 +1,12 @@
+{
+  "title": "The first Queens album",
+  "album": "Queens of the Stone Age",
+  "year": 1998,
+  "heard": "early",
+  "guitar": "Ovation Ultra GP, neck pickup",
+  "tuning": "C standard (C F B♭ E♭ G C)",
+  "note": "The overdrive is a boost here: everything up except the drive, so the amp does the distorting. The order of the two pedals isn't documented.",
+  "amps": ["vt-40-early"],
+  "parts": [{"by": "history", "name": "Rhythm", "loose": true, "chain": ["sd-1", ["ge-7", "", "ge-7-early"]]}],
+  "sources": ["tunelit"]
+}

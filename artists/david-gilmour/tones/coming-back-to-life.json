@@ -1,0 +1,16 @@
+{
+  "title": "Coming Back to Life",
+  "album": "The Division Bell",
+  "year": 1994,
+  "heard": "pulse",
+  "guitar": "Stratocaster, neck and bridge pickups",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Intro solo","chain":["cs-2","dyna-comp","ge-7-a","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Rhythms","chain":["cs-2","tube-driver-2","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Solos","chain":["cs-2","tube-driver-2","mxr-ddl","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Intro","chain":["cs-2","dyna-comp","volume-pedal",["tc-2290","650 ms"],"ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Verse","chain":["cs-2","tube-driver-2","volume-pedal","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Solos","chain":["cs-2","dyna-comp","tube-driver-2","volume-pedal",["mxr-ddl","360 ms?"],["tc-2290","650 ms"],"ce-2-left","doppolas"],"spc":"4-5"}
+  ]
+}

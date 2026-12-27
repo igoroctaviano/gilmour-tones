@@ -1,0 +1,10 @@
+[
+  {"id": "amp", "name": "Amps"},
+  {"id": "drive", "name": "Fuzz, drive and boost"},
+  {"id": "compression", "name": "Compression"},
+  {"id": "eq", "name": "EQ and filter"},
+  {"id": "modulation", "name": "Modulation and rotary"},
+  {"id": "delay", "name": "Delay"},
+  {"id": "pitch", "name": "Octave and pitch"},
+  {"id": "other", "name": "Pedals and other"}
+]

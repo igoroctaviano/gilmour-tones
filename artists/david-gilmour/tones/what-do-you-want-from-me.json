@@ -1,0 +1,12 @@
+{
+  "title": "What Do You Want from Me",
+  "album": "The Division Bell",
+  "year": 1994,
+  "heard": "pulse",
+  "guitar": "Stratocaster, neck and bridge pickups",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Rhythms and solos","chain":["cs-2","rat","tube-driver-1","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Solo","chain":["cs-2","tube-driver-1","rat","ge-7","volume-pedal",["tc-2290","540 ms"],"ce-2-left","doppolas"]}
+  ]
+}

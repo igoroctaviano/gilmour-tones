@@ -1,0 +1,22 @@
+{
+  "name": "Josh Homme",
+  "bands": "Queens of the Stone Age, Kyuss, Them Crooked Vultures",
+  "line": "Low tunings, a wall of midrange, and small or unloved amps turned all the way up.",
+  "color": "#ee5a32",
+  "ink": "#210a04",
+  "order": 2,
+  "knob": {"setting": "vt-40-2002", "name": "Volume", "says": "Ampeg VT-40 volume, 2002"},
+  "eras": [
+    {"id": "early", "name": "Kyuss to Rated R, 1994 to 2000", "line": "Kyuss without pedals, then a boost and a filter in front of an Ampeg."},
+    {"id": "deaf", "name": "Songs for the Deaf, 2002", "line": "Engineer Eric Valentine has described the sessions amp by amp. Homme liked a lot of 600 Hz, and the microphones were placed to get it without EQ."},
+    {"id": "boards", "name": "On stage, 2010 to 2013", "line": "Knob positions here are read from photos of the boards. His tech marked every setting with white tape."}
+  ],
+  "voices": {
+    "record": {"name": "On the record", "source": "valentine"},
+    "home": {"name": "With one small amp", "source": "gw-review"},
+    "history": {"name": "The setup", "source": "mixdown-history"},
+    "rundown": {"name": "The setup", "source": "mixdown-rundown"},
+    "photo": {"name": "From the photos", "source": "custom-boards"},
+    "ours": {"name": "With pedals you can buy", "source": null}
+  }
+}

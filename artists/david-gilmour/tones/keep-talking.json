@@ -1,0 +1,15 @@
+{
+  "title": "Keep Talking",
+  "album": "The Division Bell",
+  "year": 1994,
+  "heard": "pulse",
+  "guitar": "Stratocaster, bridge pickup",
+  "note": "The intro delay is 450 ms with 360 ms.",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Rhythms","chain":["cs-2","dyna-comp","ce-2","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Verse","chain":["cs-2","tube-driver-1","rat","ge-7","volume-pedal",["tc-2290","450 ms"],"ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Solo","chain":["cs-2","tube-driver-1","rat","ge-7","volume-pedal",["tc-2290","450 ms"],"ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Talk box solo","chain":["cs-2","tube-driver-1","rat","ge-7","volume-pedal","tc-2290","ce-2-left","talk-box","doppolas"]}
+  ]
+}

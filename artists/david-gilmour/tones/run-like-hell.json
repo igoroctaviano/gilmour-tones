@@ -1,0 +1,11 @@
+{
+  "title": "Run Like Hell",
+  "album": "The Wall",
+  "year": 1979,
+  "heard": "pulse",
+  "guitar": "Telecaster, bridge pickup",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Whole song","chain":["cs-2","ce-2","ce-2-left","doppolas"]}
+  ]
+}

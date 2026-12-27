@@ -1,0 +1,16 @@
+{
+  "title": "Time",
+  "album": "The Dark Side of the Moon",
+  "year": 1973,
+  "heard": "pulse",
+  "guitar": "Stratocaster, middle and bridge pickups",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Intro","chain":["cs-2","cp-9","ce-2","tc-2290","pcm-70","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Rhythms","chain":["tube-driver-2","tc-2290","ce-2-left","doppolas"]},
+    {"by":"gilmourish","name":"Solo","chain":["p2-big-muff","tube-driver-2","uni-vibe","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Intro","chain":["dyna-comp","cp-9",["ce-2","mono"],"ge-7-b","volume-pedal",["tc-2290","470 ms"],["pcm-70","94 ms"]]},
+    {"by":"kitrae","name":"Verse / chorus","chain":["tube-driver-2",["tc-2290","430 ms"]]},
+    {"by":"kitrae","name":"Solo","chain":["sovtek-big-muff","tube-driver-2","uni-vibe","volume-pedal",["tc-2290","430 ms"]]}
+  ]
+}

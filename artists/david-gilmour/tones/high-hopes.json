@@ -1,0 +1,13 @@
+{
+  "title": "High Hopes",
+  "album": "The Division Bell",
+  "year": 1994,
+  "heard": "pulse",
+  "guitar": "Nylon-string acoustic, Jedson lap steel",
+  "amps": ["hiwatt-1994"],
+  "parts": [
+    {"by":"gilmourish","name":"Slide","chain":["cs-2","tube-driver-2","tc-2290","ce-2-left","doppolas"]},
+    {"by":"kitrae","name":"Verse acoustic","chain":["cs-2","dyna-comp","volume-pedal","ce-2-left"]},
+    {"by":"kitrae","name":"Solo","chain":["cs-2","tube-driver-2","volume-pedal",["tc-2290","420 ms"],"ce-2-left","doppolas"]}
+  ]
+}
