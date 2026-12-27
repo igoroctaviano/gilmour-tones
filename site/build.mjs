@@ -115,16 +115,18 @@ const UNITS = '<div class="units" role="group" aria-label="Show knob positions a
 
 /* ---------- Pages ---------- */
 
+/** The name in two staggered lines, the second tucked under the first. */
+const LOGO = `<span class="logo">${SITE.logo.map(l => `<span>${esc(l)}</span>`).join(' ')}</span>`;
 const files = new Map(), put = (n, d) => files.set(n, Buffer.from(d));
 function page(path, title, body, {here = '', artist, about = SITE.description} = {}){
   const up = '../'.repeat(path.split('/').length - 1) || './', cur = n => n === here ? ' aria-current="page"' : '';
   put(path + 'index.html', `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(about)}">
-<link rel="icon" href="${up}icon.svg"><link rel="preload" href="${up}fonts/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${up}style.css">
+<link rel="icon" href="${up}icon.svg"><link rel="preload" href="${up}fonts/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="${up}fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${up}style.css">
 <script>try{document.documentElement.dataset.dial=localStorage.getItem('dial')||'clock'}catch{}document.documentElement.classList.add('js')</script></head>
 <body${artist ? ` style="--a:${artist.color};--ai:${artist.ink}"` : ''}>
 <a class="skip" href="#main">Skip to the content</a>
-<header class="top"><a class="brand" href="${up}"${cur('home')}>${esc(SITE.name)}</a><nav aria-label="Site">${ARTISTS.map(a => `<a href="${up}${a.id}/" style="--a:${a.color}"${cur(a.id)}><i></i>${esc(a.name.split(' ').pop())}</a>`).join('')}<a href="${up}gear/"${cur('gear')}>Gear</a></nav></header>
+<header class="top">${here === 'home' ? '' : `<a class="brand" href="${up}">${LOGO}</a>`}<nav aria-label="Site">${ARTISTS.map(a => `<a href="${up}${a.id}/" style="--a:${a.color}"${cur(a.id)}><i></i>${esc(a.name.split(' ').pop())}</a>`).join('')}<a href="${up}gear/"${cur('gear')}>Gear</a></nav></header>
 <main id="main">${body}</main>
 <footer><p>© 2026 Igor Octaviano. Not connected to the artists or the makers.</p><p><a href="${up}sources/">Sources</a><a href="${SITE.repo}">Code and data</a></p></footer>
 <script src="${up}site.js" defer></script></body></html>`);
@@ -134,7 +136,7 @@ function page(path, title, body, {here = '', artist, about = SITE.description} =
 {
   const side = a => { const s = a.settings[a.knob.setting], p = position(s.values[a.knob.name], s.basis, a.knob.setting);
     return `<a class="side" href="${a.id}/" style="--a:${a.color};--ai:${a.ink}"><h2>${a.name.split(' ').map(w => `<span>${esc(w)}</span>`).join(' ')}</h2><p class="bands">${esc(a.bands)}</p><figure>${dial(p)}<figcaption>${esc(a.knob.says)}: ${said(p)}</figcaption></figure><p class="go">${a.tones.length} tones</p></a>`; };
-  page('', `${SITE.name}: ${SITE.question}`, `<h1 class="ask">${esc(SITE.question)}</h1>
+  page('', `${SITE.name}: ${SITE.question}`, `<header class="intro-home"><h1>${LOGO}</h1><p>${esc(SITE.question)}</p></header>
 <div class="sides">${ARTISTS.map(side).join('')}</div>
 <section class="wrap all"><div class="find"><h2>All ${TONES.length} tones</h2><input id="q" type="search" placeholder="Song, pedal or amp" aria-label="Search the tones"></div><p id="none" role="status"></p>
 <ul class="rows">${TONES.map(t => row(t, '', true)).join('')}</ul></section>`, {here: 'home'});
@@ -184,7 +186,7 @@ page('sources/', `Sources: ${SITE.name}`, `<div class="wrap"><header class="plai
 
 put('style.css', txt('site/style.css'));
 put('site.js', txt('site/site.js'));
-put('fonts/archivo.woff2', read(join(TOP, 'site/fonts/archivo.woff2')));
+for (const f of ['archivo', 'newsreader']) put(`fonts/${f}.woff2`, read(join(TOP, `site/fonts/${f}.woff2`)));
 put('icon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="18" r="13" fill="#17181a"/><path d="M16 18l6-9" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><rect x="20" y="0" width="8" height="8" rx="1" fill="${ARTISTS[0].color}" transform="rotate(34 24 4)"/></svg>`);
 
 /** Every link inside the site must lead to a file. */
