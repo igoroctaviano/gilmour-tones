@@ -1,8 +1,8 @@
-# Tones
+# Tomestomb
 
 How to set the pedals and the amp for the sound of a guitarist, song by song. It started as a page of David Gilmour settings and now holds David Gilmour and Josh Homme, with room for more.
 
-"Tones" is a working name. It is set in one place, [site/site.json](site/site.json).
+The name and the address are set in one place, [site/site.json](site/site.json).
 
 | Folder | What it is |
 |---|---|
@@ -16,7 +16,7 @@ How to set the pedals and the amp for the sound of a guitarist, song by song. It
 
 ```bash
 node site/build.mjs
-python3 -m http.server 8770 --bind 127.0.0.1 --directory _site/tones
+python3 -m http.server 8770 --bind 127.0.0.1 --directory _site/tomestomb
 ```
 
 Then open `http://127.0.0.1:8770`. The build stops and says why if a file names a pedal, a knob, a setting or a source that doesn't exist.
