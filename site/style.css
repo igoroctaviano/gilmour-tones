@@ -20,8 +20,7 @@ button,input{font:inherit;color:inherit}
 
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:0 var(--pad)}
 .brand{padding:8px 0;font-size:25px;text-decoration:none}
-.logo{display:inline-grid;line-height:.79;letter-spacing:-.05em;white-space:nowrap}
-.logo span:first-child{padding-left:1.04em}
+.logo{display:inline-grid;line-height:.84;letter-spacing:-.05em;white-space:nowrap}
 .top nav{margin-left:auto}
 .top nav{display:flex;gap:4px;margin-right:-12px}
 .top nav a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;text-decoration:none;font-weight:550}

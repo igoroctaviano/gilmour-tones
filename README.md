@@ -2,7 +2,7 @@
 
 How to set the pedals and the amp for the sound of a guitarist, song by song. It started as a page of David Gilmour settings and now holds David Gilmour and Josh Homme, with room for more.
 
-The name and the address are set in one place, [site/site.json](site/site.json). `logo` is the name split into its two staggered lines.
+The name and the address are set in one place, [site/site.json](site/site.json). `logo` is the name split into its two lines.
 
 | Folder | What it is |
 |---|---|

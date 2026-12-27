@@ -115,7 +115,7 @@ const UNITS = '<div class="units" role="group" aria-label="Show knob positions a
 
 /* ---------- Pages ---------- */
 
-/** The name in two staggered lines, the second tucked under the first. */
+/** The name in two lines, both flush left. */
 const LOGO = `<span class="logo">${SITE.logo.map(l => `<span>${esc(l)}</span>`).join(' ')}</span>`;
 const files = new Map(), put = (n, d) => files.set(n, Buffer.from(d));
 function page(path, title, body, {here = '', artist, about = SITE.description} = {}){
