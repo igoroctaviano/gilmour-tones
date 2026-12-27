@@ -84,14 +84,16 @@ const TONES = ARTISTS.flatMap(a => a.tones);
 
 /* ---------- Drawing the gear ---------- */
 
-/** The strip of tape by a knob, as on a touring pedal board: its line says where the knob goes. */
-const tape = (deg, basis) => `<g transform="rotate(${deg} 40 40)"><rect class="tape ${basis}" x="34.5" y=".8" width="11" height="13" rx="1"/><path class="pen" d="M40 3v8.6"/></g>`;
 const at = (deg, r) => { const t = deg * Math.PI / 180; return `${(40 + r * Math.sin(t)).toFixed(1)} ${(40 - r * Math.cos(t)).toFixed(1)}`; };
-const TICKS = Array.from({length: 11}, (_, i) => { const d = -SWEEP + i * 30; return `M${at(d, 27)}L${at(d, 30)}`; }).join('');
+const RING = 32, arc = (from, to) => to - from > 1 ? `M${at(from, RING)}A${RING} ${RING} 0 ${to - from > 180 ? 1 : 0} 1 ${at(to, RING)}` : '';
+/** The dot that marks a setting. Full, half and empty say how sure it is. */
+const dot = (x, y, basis) => `<g class="dot" transform="translate(${x} ${y})"><circle r="3.4"/>${basis === 'estimate' ? '' : `<path d="${basis === 'recreated' ? 'M0 -3.4A3.4 3.4 0 0 0 0 3.4Z' : 'M-3.4 0A3.4 3.4 0 1 0 3.4 0A3.4 3.4 0 1 0 -3.4 0Z'}"/>`}</g>`;
+/** A knob inside the line of its travel, which breaks where the dot sits. A range is a band instead of a dot. */
 function dial(p){
-  const cap = p.unknown ? '<circle class="cap" cx="40" cy="40" r="22"/><text x="40" y="47" text-anchor="middle">?</text>'
-    : `${p.from !== p.to ? `<path class="span" d="M${at(p.from, 25)}A25 25 0 0 1 ${at(p.to, 25)}"/>` : ''}<g class="turn" style="--to:${(p.from + p.to) / 2}deg"><circle class="cap" cx="40" cy="40" r="22"/><path class="point" d="M40 20v13"/></g>${tape((p.from + p.to) / 2, p.basis)}`;
-  return `<svg class="dial" viewBox="0 0 80 80" aria-hidden="true"><path class="ticks" d="${TICKS}"/>${cap}</svg>`;
+  const svg = s => `<svg class="dial" viewBox="0 0 80 80" aria-hidden="true">${s}</svg>`, cap = '<circle class="cap" cx="40" cy="40" r="24"/>';
+  if (p.unknown) return svg(`<path class="travel" d="${arc(-SWEEP, SWEEP)}"/>${cap}<text x="40" y="47" text-anchor="middle">?</text>`);
+  const mid = (p.from + p.to) / 2, range = p.from !== p.to, gap = 11;
+  return svg(`<path class="travel" d="${arc(-SWEEP, p.from - gap)}${arc(p.to + gap, SWEEP)}"/><g class="turn" style="--to:${mid}deg">${cap}<path class="point" d="M40 19v10"/></g>${range ? `<path class="span" d="${arc(p.from, p.to)}"/>` : dot(...at(mid, RING).split(' '), p.basis)}`);
 }
 const said = p => p.unknown ? '<span class="v">not known</span>' : `<span class="v"><i class="c">${p.clock}</i><i class="n">${p.ten}</i></span>`;
 function face(g, s){
@@ -110,7 +112,7 @@ function unit({gear, note, setting}, up, link = true){
 }
 const chips = l => `<span class="chips" aria-hidden="true">${l.map(g => `<i style="--c:${GEAR[g].color}"></i>`).join('')}</span>`;
 const row = (t, up, who) => `<li data-a="${t.artist.id}" data-q="${esc([t.title, t.album, t.artist.name, t.tuning, t.guitar, ...[...t.gear, ...t.amped].map(g => GEAR[g].maker + ' ' + GEAR[g].name)].filter(Boolean).join(' ').toLowerCase())}"><a href="${up}${t.path}"><b>${esc(t.title)}</b><span class="from">${who ? `${esc(t.artist.name)}, ` : ''}${esc(t.album)}${/\d{4}$/.test(t.album) ? '' : `, ${t.year}`}</span>${chips([...t.gear, ...t.amped])}</a></li>`;
-const LEGEND = `<div class="legend"><p>The tape by each knob says how sure the setting is.</p><ul>${Object.entries(BASIS).map(([k, [n, l]]) => `<li><svg viewBox="33 0 14 15" aria-hidden="true">${tape(0, k)}</svg><span><b>${n}.</b> ${l}</span></li>`).join('')}</ul></div>`;
+const LEGEND = `<div class="legend"><p>The dot by each knob says how sure the setting is.</p><ul>${Object.entries(BASIS).map(([k, [n, l]]) => `<li><svg viewBox="-5 -5 10 10" aria-hidden="true">${dot(0, 0, k)}</svg><span><b>${n}.</b> ${l}</span></li>`).join('')}</ul></div>`;
 const UNITS = '<div class="units" role="group" aria-label="Show knob positions as"><button type="button" data-dial="clock" aria-pressed="true">Clock</button><button type="button" data-dial="ten" aria-pressed="false">0 to 10</button></div>';
 
 /* ---------- Pages ---------- */

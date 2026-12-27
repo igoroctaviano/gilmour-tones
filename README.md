@@ -57,7 +57,7 @@ Settings live in `artists/<artist>/settings.json`.
 | `"e:3:00"` | A suggestion. No source gives it. |
 | `"?"` | Not known. |
 
-Every setting says how sure it is, and the site shows it on the tape next to the knob:
+Every setting says how sure it is, and the site shows it with the dot next to the knob:
 
 - `documented`: from photos of the rig, the crew or an interview. Needs a source.
 - `recreated`: dialled in by someone else to match the sound. Needs a source.
